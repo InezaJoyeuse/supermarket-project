@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SupermarketSystem:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/SupermarketSystem_jar</output-path>
+    <root id="archive" name="SupermarketSystem.jar">
+      <element id="module-output" name="SupermarketSystem" />
+    </root>
+  </artifact>
+</component>
